@@ -1,0 +1,18 @@
+{
+  "name": "freshzo-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Freshzo - Fresh Groceries. Happier You. MERN Stack E-Commerce Storefront",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "dev": "concurrently -n SERVER,CLIENT -c green,cyan \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
